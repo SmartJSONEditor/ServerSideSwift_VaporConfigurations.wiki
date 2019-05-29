@@ -13,4 +13,4 @@ To checkout your project from git
 
 `vapor new hellovapor --template=SmartJSONEditor/hellovapor.git`
 
-`vapor new <Folder Name> --template=<Git UserName>/<Repository Name>.git`
+`vapor new <Folder Name> --template=<Git User Name>/<Repository Name>.git`
