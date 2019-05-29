@@ -1,6 +1,7 @@
 # Check for vapor
 Run following terminal command to check for vapor and what supported configurations your current mac system is allowed to run
 **Terminal:**
+
 `eval "$(curl -sL check.vapor.sh)"`
 
 **Expect something like:**
@@ -18,6 +19,10 @@ http://vapor.team
 
 # Install Homebrew
 **Terminal:**
+
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
+# Install Vapor 3
+**Terminal:**
 
+`brew install vapor/tap/vapor`
