@@ -13,12 +13,3 @@
 **Terminal:**
 
 `brew install vapor/tap/vapor`
-
-#Install MySQL
-
-`brew install mysql@5.6`
-
-To run mysql after restar run
-
-
-
