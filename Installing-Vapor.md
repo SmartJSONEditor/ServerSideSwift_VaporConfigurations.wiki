@@ -13,3 +13,8 @@
 **Terminal:**
 
 `brew install vapor/tap/vapor`
+
+## Check for Vapor
+**Terminal:**
+
+`vapor --help`
