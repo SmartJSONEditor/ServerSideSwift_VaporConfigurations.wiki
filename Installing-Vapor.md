@@ -18,3 +18,7 @@
 **Terminal:**
 
 `vapor --help`
+
+# Setup Xcode Command Line Tools
+**Terminal**
+`sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
