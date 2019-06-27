@@ -20,14 +20,5 @@
 
 To run mysql after restar run
 
-`/usr/local/opt/mysql@5.6/bin/mysql.server start`
-
-To connect
-
-`mysql -uroot`
-
-To have autostarted mysql
-
-`brew services start mysql@5.6`
 
 
