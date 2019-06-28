@@ -23,9 +23,18 @@ After Installing:
 `docker run --name mysql -e MYSQL_ROOT_PASSWORD=root -e MYSQL_USER=jan -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=vapor -p 3306:3306 -d mysql/mysql-server:5.6`
 
 ## Check for MySQL database
+
+Enter as a root user
+
 **Terminal**
 
-`docker exec -it mysql mysql -u jan -ppassword`
+`docker exec -it mysql mysql -u root -p{root password}`
+
+`docker exec -it mysql mysql -u root -proot`
+
+Show Databases
+
+`mysql> SHOW DATABASES;`
 
 ## Restart Docker after machine restart
 **Terminal**
