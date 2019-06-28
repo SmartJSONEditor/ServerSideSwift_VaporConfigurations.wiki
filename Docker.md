@@ -1,7 +1,13 @@
 # Using Docker: Common tasks in terminal
+## List installed containers
 
 **Terminal**
 
-List currently running containers
+`docker images`
+
+## List currently running containers
+
+**Terminal**
 
 `docker ps -a`
+
