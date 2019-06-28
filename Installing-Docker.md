@@ -40,7 +40,7 @@ To Quit mysql console
 
 `mysql>quit`
 
-## Restart Docker after machine restart
+## Restart Docker after macOS restart
 **Terminal**
 
 `docker start mysql`
