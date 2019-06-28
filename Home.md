@@ -5,3 +5,5 @@
 
 [2. Install Docker For MySQL local support](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-Docker)
 ## Installing on AWS EC2
+
+[3. Using Docker, common tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Using-Docker)
