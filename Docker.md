@@ -1,6 +1,6 @@
 # Using Docker: Common tasks in terminal
 
-*Terminal*
+**Terminal**
 
 List currently running containers
 
