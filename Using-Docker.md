@@ -11,3 +11,11 @@
 
 `docker ps -a`
 
+## List ports used for container
+
+**Terminal**
+
+`docker port {container name}`
+
+`docker port mysql`
+
