@@ -1,4 +1,11 @@
 # Using Docker: Common tasks in terminal
+
+## Help
+
+**Terminal**
+
+`docker --help`
+
 ## List installed containers
 
 **Terminal**
