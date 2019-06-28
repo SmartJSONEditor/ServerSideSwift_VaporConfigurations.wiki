@@ -24,7 +24,7 @@ After Installing:
 
 ## Check for MySQL database
 
-Enter as a root user
+Enter as a root user to manage mysql via mysql console:
 
 **Terminal**
 
