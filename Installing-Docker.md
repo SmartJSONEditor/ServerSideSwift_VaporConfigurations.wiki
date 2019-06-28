@@ -16,7 +16,7 @@ After Installing:
 ## Create MySQL database
 **Terminal**
 
-`docker run --name mysql -e MYSQL_USER=jan -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=vapor -p 3306:3306 -d mysql/mysql-server:5.6`
+`docker run --name mysql -e MYSQL_USER={username} -e MYSQL_PASSWORD={password} -e MYSQL_DATABASE={database name} -p 3306:3306 -d mysql/mysql-server:5.6`
 
 ## Check for MySQL database
 **Terminal**
