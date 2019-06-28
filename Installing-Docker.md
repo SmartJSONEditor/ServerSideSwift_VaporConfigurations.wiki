@@ -36,6 +36,10 @@ Show Databases
 
 `mysql> SHOW DATABASES;`
 
+To Quit mysql console
+
+`mysql>quit`
+
 ## Restart Docker after machine restart
 **Terminal**
 
