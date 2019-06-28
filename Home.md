@@ -7,5 +7,7 @@
 
 [3. Using Docker, common tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Using-Docker)
 
+[4. Create / Checkout vapor app from GitHub](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Using-Vapor)
+
 ## Installing on AWS EC2
 
