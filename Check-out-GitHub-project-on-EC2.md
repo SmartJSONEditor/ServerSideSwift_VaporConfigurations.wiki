@@ -41,7 +41,13 @@ To run app in development configuration on default port http://localhost:8080
 
 **Ubuntu terminal**
 
-`vapor run`
+`vapor run --hostname=0.0.0.0 --port=9000`
+
+Application will be available at:
+
+`{EC2 public access url}:9000/`
+
+`http://ec2-54-90-89-9.compute-1.amazonaws.com:9000/`
 
 ## Stop vapor app
 
