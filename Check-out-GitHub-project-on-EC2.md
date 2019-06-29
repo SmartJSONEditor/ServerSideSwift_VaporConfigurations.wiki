@@ -8,4 +8,11 @@ To checkout and prepare project, use vapor -new command:
 
 `vapor new vaporaccountsbase --template=SmartJSONEditor/VaporAccountsBase.git`
 
- 
+
+## Build vapor app
+
+Cd into newly created folder
+
+Build vapor app:
+
+`vapor build`
