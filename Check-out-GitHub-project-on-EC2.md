@@ -17,9 +17,9 @@ Build vapor app:
 
 `vapor build`
 
-## update to latest branch change
+## Update to latest branch change
 
-When actualizing we just want to fetch the latest changes and reset our git to latest remote version on github. No merging involving.
+When actualizing we just want to fetch the latest changes and reset our git to latest remote version on github. No merging involving to just rebuild the executable file.
 
 **Ubuntu Terminal**
 
