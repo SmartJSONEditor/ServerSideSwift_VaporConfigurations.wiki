@@ -2,7 +2,7 @@
 
 ## Check for vapor 3
 
-**Terminal**
+**Ubuntu Terminal**
 
 `curl -sL check.vapor.sh`
 
