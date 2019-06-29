@@ -13,8 +13,10 @@
 
 [1. Create EC2 Ubuntu Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/AWS-EC2-Instance)
 
-[2. Install Swift on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-swift-4.2.1--in-Ubuntu-Bionic-18.04)
+[2. Connect to EC2 Ubuntu Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Connecting-to-EC2-Ubuntu-instance-via-SSH)
 
-[3. Install Vapor on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-Vapor-3-on-EC2-instance)
+[3. Install Swift on AWS EC2 Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-swift-4.2.1--in-Ubuntu-Bionic-18.04)
 
-[4. Install MySQL-Server on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-MySQL)
+[4. Install Vapor on AWS EC2 Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-Vapor-3-on-EC2-instance)
+
+[5. Install MySQL-Server on AWS EC2 Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-MySQL)
