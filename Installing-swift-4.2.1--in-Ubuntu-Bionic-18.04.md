@@ -32,5 +32,11 @@
 
 To exit swift console type **Control+d**
 
+## Install cURL
+
+**Terminal**
+
+`sudo apt install curl`
+
 
 
