@@ -27,6 +27,8 @@ Cd into app folder
 
 Pull latest changes from master
 
+`git pull {remote url} {branch name} --allow-unrelated-histories`
+
 `git pull http://github.com/SmartJSONEditor/VaporAccountsBase.git master --allow-unrelated-histories`
 
 Reset to remote head
