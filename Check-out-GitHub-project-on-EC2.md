@@ -16,3 +16,12 @@ Cd into newly created folder
 Build vapor app:
 
 `vapor build`
+
+## update to latest branch change
+
+**Ubuntu Terminal**
+
+Cd into app folder
+
+git pull http://github.com/SmartJSONEditor/VaporAccountsBase.git
+git reset --hard
