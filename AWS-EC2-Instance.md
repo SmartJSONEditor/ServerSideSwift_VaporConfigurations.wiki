@@ -26,3 +26,6 @@ https://cl.ly/943ebb0c648d
 
 Review and launch instance, create and save security key to be able to ssh into server.
 Store the SSH key somewhere as you will need to connect to EC2 instance. (App folder???)
+
+Launch instance and check its status
+
