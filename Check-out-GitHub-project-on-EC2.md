@@ -43,5 +43,9 @@ To run app in development configuration on default port http://localhost:8080
 
 `vapor run`
 
+## Stop vapor app
 
+**Ubuntu terminal**
+
+**control + c**
 
