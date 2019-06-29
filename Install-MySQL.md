@@ -63,5 +63,6 @@ mysql> `SELECT User, Host, authentication_string FROM mysql.user;`
 
 mysql> `GRANT ALL PRIVILEGES ON {database name}.* TO '{username}'@'localhost' identified by '{user password}';`
 
+## Show user permissions
 mysql> `SHOW GRANTS FOR '{username}'@'localhost';`
 
