@@ -11,3 +11,4 @@
 
 ## Installing on AWS EC2
 
+[1. Create EC2 Ubuntu Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/AWS-EC2-Instance)
