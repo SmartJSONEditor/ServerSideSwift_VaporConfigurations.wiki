@@ -9,7 +9,7 @@
 
 [4. Create / Checkout vapor app from GitHub](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Using-Vapor)
 
-## Installing on AWS EC2
+## Installing on AWS EC2 Ubuntu 18.04 
 
 [1. Create EC2 Ubuntu Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/AWS-EC2-Instance)
 
