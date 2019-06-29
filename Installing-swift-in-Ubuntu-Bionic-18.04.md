@@ -28,5 +28,9 @@
 
 `swift --help`
 
+`swift -v`
+
+To exit swift console type **Control+d**
+
 
 
