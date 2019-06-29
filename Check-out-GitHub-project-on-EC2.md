@@ -19,9 +19,17 @@ Build vapor app:
 
 ## update to latest branch change
 
+When actualizing we just want to fetch the latest changes and reset our git to latest remote version on github. No merging involving.
+
 **Ubuntu Terminal**
 
 Cd into app folder
 
-git pull http://github.com/SmartJSONEditor/VaporAccountsBase.git
-git reset --hard
+Pull latest changes from master
+
+`git pull http://github.com/SmartJSONEditor/VaporAccountsBase.git master --allow-unrelated-histories`
+
+Reset to remote head
+
+`git reset FETCH_HEAD --hard`
+
