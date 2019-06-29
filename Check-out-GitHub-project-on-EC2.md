@@ -35,3 +35,13 @@ Reset to remote head
 
 `git reset FETCH_HEAD --hard`
 
+## Run application 
+
+To run app in development configuration on default port http://localhost:8080 
+
+**Ubuntu terminal**
+
+`vapor run`
+
+
+
