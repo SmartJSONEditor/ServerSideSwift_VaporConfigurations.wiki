@@ -15,4 +15,4 @@
 
 [2. Install Swift on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-swift-4.2.1--in-Ubuntu-Bionic-18.04)
 
-[3. Install Vapor on AWS EC2 instance]()
+[3. Install Vapor on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-Vapor-3-on-EC2-instance)
