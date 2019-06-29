@@ -4,7 +4,7 @@ https://aws.amazon.com/console/
 
 https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Home:
 
-Create new server instance
+## Create new server instance
 
 Step 1
 Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-024a64a6685d05041 (64-bit x86)
