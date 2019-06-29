@@ -26,3 +26,5 @@
 [7. Install NGINX for TLS (https) support](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-Nginx-for-TLS-support)
 
 [8. Configure FTP Access for easy file access](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-EC2-FTP-Access)
+
+[9. Configure Proxy for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-Nginx-http-&-http-proxy-settings)
