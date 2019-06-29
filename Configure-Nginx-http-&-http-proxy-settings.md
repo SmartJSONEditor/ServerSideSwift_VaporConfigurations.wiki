@@ -29,3 +29,6 @@ server {
 Move the file into /etc/nginx/sites-enabled/
 
 `sudo mv proxy /etc/nginx/sites-enabled/`
+
+Restart Nginx
+
