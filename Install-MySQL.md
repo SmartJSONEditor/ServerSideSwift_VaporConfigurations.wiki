@@ -44,13 +44,13 @@ Print users
 
 mysql> `SELECT User, Host, authentication_string FROM mysql.user;`
 
-## Create vapor database
+## Create databases
 
-mysql> `CREATE DATABASE vapor;`
+mysql> `CREATE DATABASE {database name};`
 
 mysql> `SHOW DATABASES;`
 
-## Add user to vapor database:
+## Add user to databases:
 
 mysql> `INSERT INTO mysql.user (User,Host,authentication_string,ssl_cipher,x509_issuer,x509_subject)
 VALUES('{username}','localhost',PASSWORD('{user password}'),'','','');`
@@ -61,7 +61,7 @@ mysql> `SELECT User, Host, authentication_string FROM mysql.user;`
 
 ## Grant user database permissions
 
-mysql> `GRANT ALL PRIVILEGES ON vapor.* TO '{username}'@'localhost' identified by '{user password}';`
+mysql> `GRANT ALL PRIVILEGES ON {database name}.* TO '{username}'@'localhost' identified by '{user password}';`
 
 mysql> `SHOW GRANTS FOR '{username}'@'localhost';`
 
