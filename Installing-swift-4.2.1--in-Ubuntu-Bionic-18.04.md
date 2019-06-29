@@ -2,7 +2,7 @@
 
 ## Install necessary dependencies
 
-**Terminal**
+**Ubuntu Terminal**
 
 `wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | sudo apt-key add -`
 
@@ -24,7 +24,7 @@
 
 ## Test Swift
 
-**Terminal**
+**Ubuntu Terminal**
 
 `swift --help`
 
@@ -34,7 +34,7 @@ To exit swift console type **Control+d**
 
 ## Install cURL
 
-**Terminal**
+**Ubuntu Terminal**
 
 `sudo apt install curl`
 
