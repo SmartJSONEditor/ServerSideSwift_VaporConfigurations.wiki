@@ -22,6 +22,11 @@ Launch at reboot support
 
 Enter MySQL console
 
+`sudo /usr/bin/mysql -u root -psudo`
+
+// Password is nil, just press enter
+
+(To exit the mysql shell mysql>quit)
 
 
 
