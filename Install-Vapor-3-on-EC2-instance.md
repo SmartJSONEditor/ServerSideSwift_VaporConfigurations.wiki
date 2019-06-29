@@ -5,3 +5,11 @@
 **Terminal**
 
 `curl -sL check.vapor.sh`
+
+`curl -sL check.vapor.sh`
+
+`curl -sL apt.vapor.sh -o apt.vapor.sh`
+
+`bash ./apt.vapor.sh`
+
+`sudo apt-get install vapor`
