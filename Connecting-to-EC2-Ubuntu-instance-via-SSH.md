@@ -40,6 +40,5 @@ applicable law.
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
-ubuntu@ip-172-31-89-119:~$ 
-`
+ubuntu@ip-172-31-89-119:~$`
 
