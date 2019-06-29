@@ -24,3 +24,5 @@
 [6. Checkout and run Vapor app on AWS EC2 Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Check-out-and-Run-GitHub-project-on-EC2)
 
 [7. Install NGINX for TLS (https) support](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Install-Nginx-for-TLS-support)
+
+[8. Configure FTP Access for easy directory uploads](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-EC2-FTP-Access)
