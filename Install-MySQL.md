@@ -16,4 +16,12 @@ Start MySQL-Server
 
 `sudo systemctl start mysql`
 
+Launch at reboot support
+
+`sudo systemctl enable mysql`
+
+Enter MySQL console
+
+
+
 
