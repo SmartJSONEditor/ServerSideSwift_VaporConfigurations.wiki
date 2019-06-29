@@ -13,3 +13,9 @@
 `bash ./apt.vapor.sh`
 
 `sudo apt-get install vapor`
+
+## Check for vapor
+
+**Ubuntu Terminal**
+
+`vapor --help`
