@@ -12,3 +12,5 @@
 ## Installing on AWS EC2
 
 [1. Create EC2 Ubuntu Instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/AWS-EC2-Instance)
+
+[2. Install Swift on AWS EC2 instance](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-swift-4.2.1--in-Ubuntu-Bionic-18.04)
