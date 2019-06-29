@@ -1,1 +1,25 @@
-TBD
+# Create new Ubuntu Instance
+
+https://aws.amazon.com/console/
+
+https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Home:
+
+Create new server instance
+
+Step 1
+Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-024a64a6685d05041 (64-bit x86)
+
+Step 2 (Select t2.micro free tier)
+t2.micro (Variable ECUs, 1 vCPUs, 2.5 GHz, Intel Xeon Family, 1 GiB memory, EBS only)
+
+Step 3
+Default
+
+Step 4
+Default
+
+Step 5
+Default
+
+Step 6 (Security Groups)
+https://cl.ly/943ebb0c648d
