@@ -1,5 +1,7 @@
 # Install MySQL
 
+## Install MySQL server
+
 **Ubuntu Terminal**
 
 `sudo apt-get update`
@@ -20,6 +22,8 @@ Launch at reboot support
 
 `sudo systemctl enable mysql`
 
+## Configure MySQL
+
 Enter MySQL console
 
 `sudo /usr/bin/mysql -u root -psudo`
@@ -28,5 +32,36 @@ Enter MySQL console
 
 (To exit the mysql shell mysql>quit)
 
+**MySQL Terminal**
 
+## Update root password
+
+mysql>`UPDATE mysql.user SET authentication_string = PASSWORD('{root user password}') WHERE User = 'root';`
+
+mysql> `FLUSH PRIVILEGES;`
+
+Print users
+
+mysql> `SELECT User, Host, authentication_string FROM mysql.user;`
+
+## Create vapor database
+
+mysql> `CREATE DATABASE vapor;`
+
+mysql> `SHOW DATABASES;`
+
+## Add user to vapor database:
+
+mysql> `INSERT INTO mysql.user (User,Host,authentication_string,ssl_cipher,x509_issuer,x509_subject)
+VALUES('{username}','localhost',PASSWORD('{user password}'),'','','');`
+
+mysql> `FLUSH PRIVILEGES;`
+
+mysql> `SELECT User, Host, authentication_string FROM mysql.user;`
+
+## Grant user database permissions
+
+mysql> `GRANT ALL PRIVILEGES ON vapor.* TO '{username}'@'localhost' identified by '{user password}';`
+
+mysql> `SHOW GRANTS FOR '{username}'@'localhost';`
 
