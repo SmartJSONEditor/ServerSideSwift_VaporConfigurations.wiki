@@ -1,3 +1,1 @@
-# Install cerbot
-
-https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx 
+https://www.linode.com/docs/web-servers/nginx/enable-tls-on-nginx-for-https-connections/
