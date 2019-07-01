@@ -30,3 +30,5 @@
 [9. Configure autostart deamon for debug/release vapor app automatic startup](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-restart-daemon-to-re-run-app-on-issues.)
 
 [10. Configure HTTP Proxy for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-Nginx-http-&-http-proxy-settings)
+
+[11. Configure HTTPS for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-https-access)
