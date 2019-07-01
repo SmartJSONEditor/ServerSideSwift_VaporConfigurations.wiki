@@ -93,6 +93,7 @@ If you need to review status of running deamon apps:  use sudo systemctl clean s
 
 `sudo systemctl restart vaporaccountsbase-release`
 
+Command + c to exit
 
 
 
