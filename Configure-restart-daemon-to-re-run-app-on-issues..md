@@ -4,7 +4,7 @@ When application has issue or crashes, the restart daemon will re run the app. T
 
 create a new file named: {projectname or foldername}.service on your local disk with following template:
 
-file: **vaporappservice.service**
+file: **vaporappservice_debug.service**
 
 ```
 # Systemd service file for a Vapor app
