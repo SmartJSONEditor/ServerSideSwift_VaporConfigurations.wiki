@@ -4,12 +4,12 @@ When application has issue or crashes, the restart daemon will re run the app. T
 
 create a new file named: {projectname or foldername}.service on your local disk with following template:
 
-file: **vaporappservice_debug.service**
+file: **vaporaccountsbase-debug.service**
 
 ```
 # Systemd service file for a Vapor app
 # put in /lib/systemd/system
-# use: systemctl clean stop/start/reload/restart/status app.service
+# use: systemctl clean stop/start/reload/restart/status {filename}.service
 #
 # put config files in /lib/systemd/system/app.service.d/myenv.conf
 
@@ -27,3 +27,35 @@ Restart=on-abort
 WantedBy=multi-user.target
 
 ```
+
+file: **vaporaccountsbase-release.service**
+
+```
+# Systemd service file for a Vapor app
+# put in /lib/systemd/system
+# use: systemctl clean stop/start/reload/restart/status {filename}.service
+#
+# put config files in /lib/systemd/system/app.service.d/myenv.conf
+
+[Unit]
+Description={Some description}
+After=syslog.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/{vapor app folder name}
+ExecStart=/home/ubuntu/{vapor app folder name}/.build/release/Run --hostname 0.0.0.0 --port 8080
+Restart=on-abort
+
+[Install]
+WantedBy=multi-user.target
+
+```
+
+Upload both dev, release files into **/home/ubuntu/**
+
+Move the files into **/lib/systemd/system**
+
+
+
+ 
