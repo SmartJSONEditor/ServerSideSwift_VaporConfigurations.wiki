@@ -27,4 +27,4 @@
 
 [8. Configure FTP Access for easy file access](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-EC2-FTP-Access)
 
-[9. Configure Proxy for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-Nginx-http-&-http-proxy-settings)
+[9. Configure HTTP Proxy for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-Nginx-http-&-http-proxy-settings)
