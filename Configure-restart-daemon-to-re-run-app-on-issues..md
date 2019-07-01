@@ -84,7 +84,7 @@ Reload system deamon services:
 
 Check for running applications:
 
-`systemctl status app`
+`systemctl status vaporaccountsbase-debug`
 
 
 If you need to review status of running deamon apps:  use sudo systemctl clean stop/start/reload/restart/status {app file name, as uploaded into lib/systemd/system}
