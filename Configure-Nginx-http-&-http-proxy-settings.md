@@ -42,7 +42,7 @@ Restart Nginx
 
 Now run your vapor app
 
-*Ubuntu Terminal*
+**Ubuntu Terminal**
 
 `cd {project folder}`
 
