@@ -89,9 +89,9 @@ Check for running applications:
 
 If you need to review status of running deamon apps:  use sudo systemctl clean stop/start/reload/restart/status {app file name, as uploaded into lib/systemd/system}
 
-`sudo systemctl restart vaporaccountsbase-debug`
+`sudo systemctl start vaporaccountsbase-debug`
 
-`sudo systemctl restart vaporaccountsbase-release`
+`sudo systemctl start vaporaccountsbase-release`
 
 Command + c to exit
 
