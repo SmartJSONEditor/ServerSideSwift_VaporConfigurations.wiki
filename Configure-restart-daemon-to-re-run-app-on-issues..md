@@ -66,6 +66,8 @@ Change mod
 
 `sudo chown root:root /lib/systemd/system/vaporaccountsbase-release.service`
 
+## Build development & production releases of vapor app
+
 Now build development and release versions of vapor app.
 
 CD into {vapor app project folder}
@@ -73,6 +75,27 @@ CD into {vapor app project folder}
 `vapor build`
 
 `vapor build --release`
+
+## Run daemon services
+
+Reload system deamon services: 
+
+`sudo systemctl daemon-reload`
+
+Check for running applications:
+
+`systemctl status app`
+
+
+If you need to review status of running deamon apps:  use sudo systemctl clean stop/start/reload/restart/status {app file name, as uploaded into lib/systemd/system}
+
+`sudo systemctl restart vaporaccountsbase-debug`
+
+`sudo systemctl restart vaporaccountsbase-release`
+
+
+
+
 
 
 
