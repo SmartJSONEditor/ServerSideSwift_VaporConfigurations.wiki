@@ -3,9 +3,10 @@
 In order to listen on default http port: 80, we need to configure a server "redirect" to our vapor app running on 8080 to port to regular http access.
 
 Using Cyberduck FTP client, ftp into **/etc/nginx/sites-enabled/**
-Backup/copy the default file, to disk just in case.
 
-Save the following code as proxy file (default) default as name no extension and upload it to home folder /home/ubuntu/ via FTP.
+Backup/copy the **default** file, to disk just in case.
+
+Save the following code as proxy file (default) default as name no extension and upload it to home folder **/home/ubuntu/** via FTP.
 
 ```
 server {
@@ -31,11 +32,25 @@ server {
 }
 ```
 
-Move the file into /etc/nginx/sites-enabled/
+Move the file into **/etc/nginx/sites-enabled/**
 
 `sudo mv proxy /etc/nginx/sites-enabled/`
 
 Restart Nginx
 
-``
+`sudo service nginx restart`
+
+Now run your vapor app
+
+*Ubuntu Terminal*
+
+`cd {project folder}`
+
+`vapor run`
+
+Application will run on default 8080 port.
+
+Now you can access the URL without specifying the port such:
+
+http://ec2-54-90-89-9.compute-1.amazonaws.com/
 
