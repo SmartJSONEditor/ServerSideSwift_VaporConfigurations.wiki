@@ -56,6 +56,7 @@ Upload both dev, release files into **/home/ubuntu/**
 
 Move the files into **/lib/systemd/system**
 
-
+`sudo mv vaporaccountsbase-debug.service /lib/systemd/system`
+`sudo mv vaporaccountsbase-release.service /lib/systemd/system`
 
  
