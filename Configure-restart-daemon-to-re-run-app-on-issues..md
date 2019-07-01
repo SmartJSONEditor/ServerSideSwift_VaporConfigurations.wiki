@@ -60,4 +60,20 @@ Move the files into **/lib/systemd/system**
 
 `sudo mv vaporaccountsbase-release.service /lib/systemd/system`
 
+Change mod
+
+`sudo chown root:root /lib/systemd/system/vaporaccountsbase-debug.service`
+
+`sudo chown root:root /lib/systemd/system/vaporaccountsbase-release.service`
+
+Now build development and release versions of vapor app.
+
+CD into {vapor app project folder}
+
+`vapor build`
+
+`vapor build --release`
+
+
+
  
