@@ -18,7 +18,7 @@ If you have custom domain via third party register, you will need to change the 
 1. Edit NS - Name server field and append EC2 instance address such ec2-54-90-89-9.compute-1.amazonaws.com. (Note the .)
 2. Save Record
 
-## Install Certbot HTTP access support
+## Install Certbot HTTPs access support
 
 In order to append HTTPS access follow the instructions in:
 
