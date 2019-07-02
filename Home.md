@@ -31,4 +31,4 @@
 
 [10. Configure HTTP Proxy for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-Nginx-http-&-http-proxy-settings)
 
-[11. Configure HTTPS for Nginx](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Configure-https-access)
+[11. Add custom domain and HTTPS support](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Add-Custom-Domain-port-to-EC2-Instance-&-enable-HTTPS-access)
