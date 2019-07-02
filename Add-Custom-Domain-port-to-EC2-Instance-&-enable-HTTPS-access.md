@@ -20,6 +20,27 @@ If you have custom domain via third party register, you will need to change the 
 
 ## Install Certbot HTTP access support
 
+In order to append HTTPS access follow the instructions in:
+
+https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
+
+```
+sudo apt-get update
+sudo apt-get install software-properties-common
+sudo add-apt-repository universe
+sudo add-apt-repository ppa:certbot/certbot
+sudo apt-get update
+```
+
+```
+sudo apt-get install certbot python-certbot-nginx
+```
+
+```
+sudo certbot --nginx
+```
+
+
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Congratulations! You have successfully enabled https://swiftcloudcr.com
