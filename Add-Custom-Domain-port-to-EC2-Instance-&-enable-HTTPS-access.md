@@ -64,3 +64,12 @@ IMPORTANT NOTES:
    Donating to EFF:                    https://eff.org/donate-le
 
 ```
+
+If you need to append new domain name, just run 
+
+```
+sudo certbot certonly
+```
+
+And append new domain name
+```
