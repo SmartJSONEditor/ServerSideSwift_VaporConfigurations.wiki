@@ -11,3 +11,6 @@
 8. Add Tags: Default settings
 9. Security Groups: 
 [[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-security-groups.png]]
+10. Lunch your instance and save your pem file key to disk.
+
+# Configure FTP access
