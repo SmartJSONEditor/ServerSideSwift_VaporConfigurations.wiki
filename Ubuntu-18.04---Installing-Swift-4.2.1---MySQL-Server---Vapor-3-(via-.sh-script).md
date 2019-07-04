@@ -120,3 +120,9 @@ In Ubuntu console check for swift, vapor and mysql
 `swift --version`
 
 > Swift version 4.2 (swift-4.2-RELEASE) Target: x86_64-unknown-linux-gnu
+
+`vapor --version`
+
+> Vapor Toolbox: 3.1.10
+
+
