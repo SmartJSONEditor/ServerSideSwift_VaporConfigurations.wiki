@@ -36,4 +36,6 @@
 # Common tasks commands
 ### Connect to EC2
 
+[1. Create shell script for more automated tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Run-shell-script-file)
+
 
