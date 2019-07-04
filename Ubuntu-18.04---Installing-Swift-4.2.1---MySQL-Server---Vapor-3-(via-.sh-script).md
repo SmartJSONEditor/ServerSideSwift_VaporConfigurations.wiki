@@ -82,4 +82,4 @@ echo "FINISHED INSTALLING SWIFT 4.2.1, MySQL Server, Vapor 3"
 echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
 ```
 
-FTP upload this file into /home/ubuntu/
+FTP upload this file into **/home/ubuntu/**
