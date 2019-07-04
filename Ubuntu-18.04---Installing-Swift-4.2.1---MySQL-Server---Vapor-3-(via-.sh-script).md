@@ -105,3 +105,18 @@ echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
 
 > You will be asked to confirm installation, be prepared to respond several times with "y"
 
+6. One you have confirmed all installation steps, 
+
+````
+>>>>>>>>>>>>>>>>>>>>>>>>>
+FINISHED INSTALLING SWIFT 4.2.1, MySQL Server, Vapor 3
+>>>>>>>>>>>>>>>>>>>>>>>>>
+`````
+
+# Review correct installation
+
+In Ubuntu console check for swift, vapor and mysql
+ 
+`swift --version`
+
+> Swift version 4.2 (swift-4.2-RELEASE) Target: x86_64-unknown-linux-gnu
