@@ -103,4 +103,5 @@ echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
 
 `./install-swift-mysql-vapor.sh`
 
+> You will be asked to confirm installation, be prepared to respond several times with "y"
 
