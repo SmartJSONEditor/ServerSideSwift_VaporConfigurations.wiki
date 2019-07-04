@@ -32,3 +32,54 @@ SFTP (SSH File Transfer Protocol)
 Connect to EC2 Instance via FTP client. 
 Your home directory will be **/home/ubuntu/**
 
+# Install Swift, MySQL , Vapor via script
+1. Create a new file on disk named: **install-swift-mysql-vapor.sh** with following script content:
+```
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "Installing SWIFT 4.2.1"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+
+wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | sudo apt-key add -
+sudo apt-get update
+sudo apt-add-repository "deb http://apt.llvm.org/bionic/ llvm-toolchain-bionic-6.0 main"
+sudo apt-get install -y clang-6.0 lld-6.0
+sudo apt-get install libcurl3 libpython2.7 libpython2.7-dev
+wget https://swift.org/builds/swift-4.2.1-release/ubuntu1804/swift-4.2.1-RELEASE/swift-4.2.1-RELEASE-ubuntu18.04.tar.gz
+tar xzf swift-4.2.1-RELEASE-ubuntu18.04.tar.gz
+echo "export PATH=/usr/share/swift/usr/bin:$PATH" >> ~/.bashrc
+source ~/.bashrc
+swift --help
+echo "SWIFT 4.2.1 Installed"
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "Installing CURL"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+sudo apt install curl
+echo "CURL Installed"
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "Installing MySQL Server"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+sudo apt-get update
+sudo apt-get install mysql-server
+sudo ufw allow mysql
+sudo systemctl start mysql
+sudo systemctl enable mysql
+echo "MySQL Server Installed"
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "Installing Vapor"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+curl -sL check.vapor.sh
+curl -sL apt.vapor.sh -o apt.vapor.sh
+bash ./apt.vapor.sh
+sudo apt-get install vapor
+vapor --help
+echo "Vapor Installed"
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "FINISHED INSTALLING SWIFT 4.2.1, MySQL Server, Vapor 3"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+```
+
+FTP upload this file into /home/ubuntu/
