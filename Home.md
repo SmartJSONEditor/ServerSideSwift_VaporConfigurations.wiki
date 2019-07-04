@@ -34,7 +34,6 @@
 [11. Add custom domain and HTTPS support](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Add-Custom-Domain-port-to-EC2-Instance-&-enable-HTTPS-access)
 
 # Common Ubuntu tasks
-### Connect to EC2
 
 [1. Create shell script for more automated tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Run-shell-script-file)
 
