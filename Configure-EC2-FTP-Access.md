@@ -6,7 +6,7 @@
 
 SFTP (SSH File Transfer Protocol)
 
-Server: {Your Instance Public URL} example: **http://ec2-54-90-89-9.compute-1.amazonaws.com/**
+Server: {Your Instance Public URL} example: **http://ec2-54-205-17-50.compute-1.amazonaws.com/**
 
 Port: **22**
 
