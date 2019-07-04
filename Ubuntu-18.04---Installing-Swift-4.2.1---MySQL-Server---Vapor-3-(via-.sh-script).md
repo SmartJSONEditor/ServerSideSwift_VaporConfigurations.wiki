@@ -28,3 +28,7 @@ SFTP (SSH File Transfer Protocol)
 * Password: {keep it empty}
 * SSH Private Key: {select the EC2 generated .pem file, the same file you connect to ubuntu terminal via terminal ssh}
 [[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Image%202019-06-29%20at%204.05.00%20PM.png]]
+
+Connect to EC2 Instance via FTP client. 
+Your home directory will be **/home/ubuntu/**
+
