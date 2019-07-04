@@ -15,7 +15,6 @@ Username: **ubuntu**
 Password: {keep it empty}
 
 SSH Private Key: {select the EC2 generated .pem file, the same file you connect to ubuntu terminal via terminal ssh}
-
-Image: https://cl.ly/1b72b1499648
+[[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Image%202019-06-29%20at%204.05.00%20PM.png]]
 
 
