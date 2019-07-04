@@ -21,6 +21,8 @@ SFTP (SSH File Transfer Protocol)
 
 ### Establish new connection bookmark
 
+Connection type: SFTP
+
 Server: {Your Instance Public URL} example: **http://ec2-54-205-17-50.compute-1.amazonaws.com/**
 
 Port: **22**
