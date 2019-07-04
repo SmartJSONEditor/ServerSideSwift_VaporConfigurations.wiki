@@ -1,4 +1,4 @@
-# Server Side Swift - Vapor/ MySQL database
+# Server Side Swift
 
 ## Installing for local development
 [1. Install Vapor on Mac](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Installing-Vapor)
