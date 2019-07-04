@@ -83,12 +83,15 @@ echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
 ```
 
 2. FTP upload this file into **/home/ubuntu/**
-3. Open terminal application, and cd into folder where your EC2 server instance .pem key is located
+3. Open Mac terminal application, and cd into folder where your EC2 server instance .pem key is located in your mac.
+
+`cd {somewhere your .pem file is located}`
+
 4. Change access mod of the .pem file: 
 
 `chmod 400 ec2-accesskey.pem`
 
-3. Connect to your EC2 instance via mac terminal 
+3. Connect to your EC2 instance via Mac terminal 
 
 `ssh -i "ec2-accesskey.pem" ubuntu@ec2-34-229-51-36.compute-1.amazonaws.com`
 
