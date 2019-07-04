@@ -1,0 +1,1 @@
+# Create a Ubuntu instance in AWS EC2
