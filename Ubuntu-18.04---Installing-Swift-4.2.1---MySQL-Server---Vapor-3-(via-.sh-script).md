@@ -4,3 +4,5 @@
 3. EC2 > Instances > **Launch Instance button**
 4. Select **Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-026c8acd92718196b (64-bit x86) / ami-0c46f9f09e3a8c2b5 (64-bit Arm)**
 [[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-instance-select.png]]
+5. Select micro instance: **t2.micro (Variable ECUs, 1 vCPUs, 2.5 GHz, Intel Xeon Family, 1 GiB memory, EBS only)**
+[[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-instance-type.png]]
