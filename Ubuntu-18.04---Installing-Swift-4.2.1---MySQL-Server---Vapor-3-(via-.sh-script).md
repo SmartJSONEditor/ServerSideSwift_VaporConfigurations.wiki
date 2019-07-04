@@ -6,3 +6,4 @@
 [[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-instance-select.png]]
 5. Select micro instance: **t2.micro (Variable ECUs, 1 vCPUs, 2.5 GHz, Intel Xeon Family, 1 GiB memory, EBS only)**
 [[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-instance-type.png]]
+6. Configure Instance Details: Default settings
