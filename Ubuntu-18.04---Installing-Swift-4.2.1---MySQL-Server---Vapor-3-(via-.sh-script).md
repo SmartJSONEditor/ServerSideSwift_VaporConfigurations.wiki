@@ -14,3 +14,5 @@
 10. Lunch your instance and save your pem file key to disk.
 
 # Configure FTP access
+1. Get Public URL in form of http://**ec2-00-000-00-00.compute-1.amazonaws.com**
+[[https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/blob/master/images/Ubuntu-instance-list.png]]
