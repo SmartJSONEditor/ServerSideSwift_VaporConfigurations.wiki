@@ -44,3 +44,9 @@ To Quit mysql console
 **Terminal**
 
 `docker start mysql`
+
+## Check environment variables
+
+````
+docker exec {container name} env
+```
