@@ -142,5 +142,5 @@ To exit mysql console just type: mysql>quit
 
 `mysql>quit`
 
-### Congratulations, you have installed Swift 4.2.1, MySQL server 5.7.26-0ubuntu0.18.04.1 & Vapor Toolbox: 3.1.10
+### Congratulations, you have installed Swift 4.2.1, MySQL server 5.7.26-0ubuntu0.18.04.1 & Vapor Toolbox: 3.1.10 & Nginx http server
 
