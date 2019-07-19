@@ -32,7 +32,7 @@ SFTP (SSH File Transfer Protocol)
 Connect to EC2 Instance via FTP client. 
 Your home directory will be **/home/ubuntu/**
 
-# Install Swift, MySQL , Vapor via script
+# Install Swift, MySQL , Vapor, Nginx via script
 1. Create a new file on disk named: **install-swift-mysql-vapor.sh** with following script content:
 ```
 echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
@@ -78,7 +78,14 @@ vapor --help
 echo "Vapor Installed"
 
 echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
-echo "FINISHED INSTALLING SWIFT 4.2.1, MySQL Server, Vapor 3"
+echo "Installing Nginx"
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+sudo apt-get update
+sudo apt-get install nginx
+echo "Nginx Installed"
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
+echo "FINISHED INSTALLING SWIFT 4.2.1, MySQL Server, Vapor 3, Nginx"
 echo ">>>>>>>>>>>>>>>>>>>>>>>>>"
 ```
 
