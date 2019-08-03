@@ -24,7 +24,7 @@ Remove previously installed swift files from /usr/share/swift/usr
 
 ```
 sudo rm -r /usr/share/swift/usr
-``
+```
 
 Move the usr folder into /usr/share/swift/
 
