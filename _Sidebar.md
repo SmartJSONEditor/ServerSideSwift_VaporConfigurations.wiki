@@ -1,5 +1,5 @@
 # Quick Ubuntu Install via script
-[Quick Install](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Ubuntu-18.04---Installing-Swift-5.0---MySQL-Server---Vapor-3-(via-.sh-script))
+[Quick Install](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Ubuntu-18.04---Installing-Swift-5.0--MySQL-Server---Vapor-3-(via-.sh-script))
 
 # Server Side Swift
 
