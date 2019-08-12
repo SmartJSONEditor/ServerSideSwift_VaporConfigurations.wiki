@@ -8,7 +8,7 @@ To checkout and prepare project, use vapor -new command:
 
 `vapor new vaporaccountsbase --template=SmartJSONEditor/VaporAccountsBase.git`
 
-## Checkout a specific branch
+## Checkout a specific remote branch
 ```
 git checkout -b <Remote Branch Name> origin/<Remote Branch Name>
 ```
