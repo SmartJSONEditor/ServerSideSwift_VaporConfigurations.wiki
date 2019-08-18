@@ -44,4 +44,5 @@
 
 [1. Create shell script for more automated tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/Run-shell-script-file)
 
-### [2. Common tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/UBUNTU-COMMON-COMMANDS)
+###  Commands
+[2. Common tasks](https://github.com/SmartJSONEditor/ServerSideSwift_VaporConfigurations/wiki/UBUNTU-COMMON-COMMANDS)
